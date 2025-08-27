@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,300&display=swap");
+
+body {
+  height: 100vh;
+  background-image: url("roupasbackground.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  color: black;
+}
+
+h1 {
+  font-size: 50px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+h2 {
+  font-size: 40px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+tr {
+  font-size: 15px;
+  height: 10vh;
+}
+img {
+  font-size: 100px;
+}
+.card-group button {
+  background-image: linear-gradient(to right, #00db97, #82ffa1);
+  width: 15%;
+  border-radius: 30px;
+  padding: 15px;
+  color: black;
+  border: 0px;
+  outline: 0;
+  font-size: large;
+}
+.btn button:hover {
+  background-image: linear-gradient(to right, white, grey);
+}
+
+.cadastro-container {
+  background: #00db97;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  margin: auto;
+}
+
+.cadastro-titulo {
+  margin-bottom: 20px;
+  color: #002c00;
+}
+
+.cadastro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-grupo {
+  text-align: left;
+}
+
+.form-label {
+  font-weight: bold;
+  color: #002c00;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background-color: #ffffff;
+  color: #002c00;
+}
+
+.form-input:focus {
+  border: 2px solid #82ffa1;
+}
+
+.btn-cadastrar {
+  background-color: #002c00;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-cadastrar:hover {
+  background-color: #82ffa1;
+  color: #002c00;
+}
+
+.agradecimento-container {
+  background: #00db97;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+.agradecimento-titulo {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #002c00;
+}
+
+.agradecimento-mensagem {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #002c00;
+}
+
+.btn-voltar {
+  display: inline-block;
+  background-color: #002c00;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-voltar:hover {
+  background-color: #82ffa1;
+  color: #002c00;
+}
